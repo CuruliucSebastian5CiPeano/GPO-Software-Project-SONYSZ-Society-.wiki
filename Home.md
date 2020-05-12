@@ -4,4 +4,4 @@ La mia azienda, SONYSZ Society,  è incaricata di gestire il progetto di informa
 
 ![](https://github.com/CuruliucSebastian5CiPeano/GPO-Software-Project-SONYSZ-Society-/blob/master/Schema%20azienda%20HOME.PNG)
 
-Più dettagli del progetto nel  
+Più dettagli del progetto nel Projec Charter[ https://github.com/CuruliucSebastian5CiPeano/GPO-Software-Project-SONYSZ-Society-/wiki/Project-Charter]
