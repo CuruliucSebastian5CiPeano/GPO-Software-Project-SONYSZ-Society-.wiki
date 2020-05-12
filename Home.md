@@ -1,1 +1,1 @@
-Progetto commissionato da 
+# Gestione componenti hardware nel magazzino
