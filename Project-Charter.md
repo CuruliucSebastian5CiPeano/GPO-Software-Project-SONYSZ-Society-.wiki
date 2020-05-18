@@ -6,8 +6,8 @@ Ogni prodotto dovra essere registrato in quale sede appartiene.
 
 Chi potra accede al database:
 
-* - cliente: si registrera tramite un account per vedere in quale sede risiede il prodotto desiderato;
-* - commesso: dovranno avere un account con credenziali speciali, verificato al primo accesso al server.
+- cliente: si registrera tramite un account per vedere in quale sede risiede il prodotto desiderato;
+- commesso: dovranno avere un account con credenziali speciali, verificato al primo accesso al server.
 
 ## Risultati attesi
 
@@ -56,11 +56,12 @@ a. inserimentto di un componenete hardware
 4. Autori documenti - Tutti i componenti dell'azienda SONYSZ Society 
 5. Utenti - Clienti che prenotano e comprano capi, amministratore sistema, dipendenti che gestiscono l'inserimento e la rimozione dei capi dal sistema DB, installatori e formatori (azienda SONYSZ Society)
 6. Altri - Negozi che ospiteranno i terminali
-### Ambito del progetto
+## Ambito del progetto
 I vincoli che ci sono stati dati dall'azienda BBT SaS, dopo le varie riunioni sono:
 1. Terminali in ogni negozio
 - dovranno essere collegatI alla rete interna per collegarsi nel D, saper leggere i codici a barre
 2. Sicurezza nel sito con firewall di ultima generazione
 3. L'interfaccia
 - l'interfaccia dovrà essere userfriendly, cosi che ogni utente si trova a suo agio mentre la usa e sia semplice
-4. Al login, che sia cliente o dipendente, si dovra autentificarsi con un documento valido affinche ne dimostri l'autenticità della persona che è dietro lo schermo. 
+4. Autentificazione 
+- al login, che sia cliente o dipendente, si dovra autentificarsi con un documento valido affinche ne dimostri l'autenticità della persona che è dietro lo schermo. 
