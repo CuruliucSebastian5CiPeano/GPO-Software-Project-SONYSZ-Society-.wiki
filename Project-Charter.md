@@ -22,8 +22,7 @@ L'interfaccia user-friendly dovrà essere differente dal tipo di utente che che 
 
 ### Gestione componenti hardware nel magazzino
 1. Aggiunta di un prodotto nel sistema
-a. inserimentto di un componenete hardware
-- attributi: tipo, aziendaProduttrice, prezzo, descrizione, sedeAppartenenza, disponibilità
+- inserimento di un nuovo componente hardware, con attributi: tipo, aziendaProduttrice, prezzo, descrizione, sedeAppartenenza, disponibilità
 2. Ricerca di un prodotto nel sistema
 - ricerca con singolo elemento
 - ricerca con elementi multipli
@@ -63,5 +62,10 @@ I vincoli che ci sono stati dati dall'azienda BBT SaS, dopo le varie riunioni so
 2. Sicurezza nel sito con firewall di ultima generazione
 3. L'interfaccia
 - l'interfaccia dovrà essere userfriendly, cosi che ogni utente si trova a suo agio mentre la usa e sia semplice
-4. Autentificazione 
+4. Autentificazione
 - al login, che sia cliente o dipendente, si dovra autentificarsi con un documento valido affinche ne dimostri l'autenticità della persona che è dietro lo schermo. 
+## Analisi dei rischi
+I rischi in cui possiamo incorrere durante lo sviluppo e la progettazione di questo progetto sono:
+- Imprevisti tecnici (errori, problemi o perdita di dati)
+- Si supera il budget previsto, anche quello per gli imprevisti
+- Superamento del tempo previsto,
