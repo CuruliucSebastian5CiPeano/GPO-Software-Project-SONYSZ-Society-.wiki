@@ -83,4 +83,39 @@ La nostra azienda ha solo due persone disponibili, le quali avranno per forza pi
 - Back-end Developer - Paolo Pedone
 - Full-Stack Developer - Curuliuc Seabstian, Paolo Pedone
 
-Sarà commissionata la costruzione dei terminali a un'azienda esterna, esperta nel settore, in quanto la nostra azienda non ne è capace.
+## Matrice delle responsabilità (RACI)
+![](https://github.com/CuruliucSebastian5CiPeano/GPO-Software-Project-SONYSZ-Society-/blob/master/RACI%20SONYSZ%20SOCIETY.PNG?raw=true)
+
+## Piano dei costi
+
+Si dovra tenere conto di tre variabili dei costi:
+- Costi di produzione
+1. Si avranno due dipendenti da pagare per la durata di 4 mesi di lavoro con 1500 EURO al mese ognuno.
+2. Il costo è di 12000 EURO
+- Spese hardware
+1. Costo del database Database: 4000 EURO
+2. Firewall di ultima generazione richiesta dal cliente stesso: 3500 EURO
+3. Costo terminali: 6000 EURO
+- Budget imprevisti
+
+Il budget degli imprevisti è di 4000 EURO.
+
+**Le previsioni dei costi in totale sono di 29500 EURO. **
+## Piango Logico Temporale
+
+## Milestones
+
+- Inizio pianificazione lavoro
+- Generazione tabelle DataBase
+- Installazione DB e Firewall
+- Stesura HLD Document
+- Completate pagine LOGIN e ricerca
+- Completata User Interface per dipendenti e clienti
+- Dimostrazione del terminale al cliente (DEMO)
+- Installazione dei terminali 
+- Testing Alpha completato
+- Testing Beta completato
+- Stesura documentazione 
+- Installazione sito
+- Formazione dei dipendenti 
+- FINE - lavoro
