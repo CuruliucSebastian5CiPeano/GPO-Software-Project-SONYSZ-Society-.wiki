@@ -48,6 +48,7 @@ L'interfaccia user-friendly dovrà essere differente dal tipo di utente che che 
 - Ricerca prodotto
 - Eliminazione prodotto (per gli utenti autorizzati)
 - Prenotazione prodotto
+
 ## Attori principali e ruolo 
 1. Project Manager - Curuliuc Sebastian
 2. Cliente - Azienda BBT SaS
@@ -55,6 +56,7 @@ L'interfaccia user-friendly dovrà essere differente dal tipo di utente che che 
 4. Autori documenti -  Curuliuc Sebastian, Paolo Pedone
 5. Utenti - Clienti che prenotano e comprano capi, amministratore sistema, dipendenti che gestiscono l'inserimento e la rimozione dei capi dal sistema DB, installatori e formatori (azienda SONYSZ Society)
 6. Altri - Negozi che ospiteranno i terminali
+
 ## Ambito del progetto
 I vincoli che ci sono stati dati dall'azienda BBT SaS, dopo le varie riunioni sono:
 1. Terminali in ogni negozio
@@ -90,8 +92,8 @@ La nostra azienda ha solo due persone disponibili, le quali avranno per forza pi
 
 Si dovra tenere conto di tre variabili dei costi:
 - Costi di produzione
-1. Si avranno due dipendenti da pagare per la durata di 4 mesi di lavoro con 1500 EURO al mese ognuno.
-2. Il costo è di 12000 EURO
+1. Si avranno due dipendenti da pagare per la durata di 3 mesi di lavoro con 1500 EURO al mese ognuno.
+2. Il costo è di 9000 EURO
 - Spese hardware
 1. Costo del database Database: 4000 EURO
 2. Firewall di ultima generazione richiesta dal cliente stesso: 3500 EURO
@@ -100,9 +102,14 @@ Si dovra tenere conto di tre variabili dei costi:
 
 Il budget degli imprevisti è di 4000 EURO.
 
-**Le previsioni dei costi in totale sono di 29500 EURO. **
+Le previsioni dei costi in totale sono di 26500 EURO. 
+
+## Work Breakdownd Structure
+![](https://github.com/CuruliucSebastian5CiPeano/GPO-Software-Project-SONYSZ-Society-/blob/master/wbs.PNG?raw=true)
+
+
 ## Piango Logico Temporale
-![](https://github.com/CuruliucSebastian5CiPeano/GPO-Software-Project-SONYSZ-Society-/blob/master/Planning%20Roadmap.png)
+
 
 ## Milestones
 
