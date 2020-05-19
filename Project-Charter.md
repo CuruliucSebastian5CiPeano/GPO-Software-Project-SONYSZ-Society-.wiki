@@ -102,6 +102,7 @@ Il budget degli imprevisti è di 4000 EURO.
 
 **Le previsioni dei costi in totale sono di 29500 EURO. **
 ## Piango Logico Temporale
+![](https://github.com/CuruliucSebastian5CiPeano/GPO-Software-Project-SONYSZ-Society-/blob/master/Planning%20Roadmap.png)
 
 ## Milestones
 
