@@ -109,7 +109,7 @@ Le previsioni dei costi in totale sono di 26500 EURO.
 
 
 ## Piango Logico Temporale
-
+![](https://github.com/CuruliucSebastian5CiPeano/GPO-Software-Project-SONYSZ-Society-/blob/master/Planning%20Roadmap%20(2).png)
 
 ## Milestones
 
