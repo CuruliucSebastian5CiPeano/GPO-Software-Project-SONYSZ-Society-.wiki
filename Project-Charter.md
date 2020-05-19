@@ -51,8 +51,8 @@ L'interfaccia user-friendly dovrà essere differente dal tipo di utente che che 
 ## Attori principali e ruolo 
 1. Project Manager - Curuliuc Sebastian
 2. Cliente - Azienda BBT SaS
-3. Sviluppatori - Tutti i componenti dell'azienda SONYSZ Society
-4. Autori documenti - Tutti i componenti dell'azienda SONYSZ Society 
+3. Sviluppatori - Curuliuc Sebastian, Paolo Pedone
+4. Autori documenti -  Curuliuc Sebastian, Paolo Pedone
 5. Utenti - Clienti che prenotano e comprano capi, amministratore sistema, dipendenti che gestiscono l'inserimento e la rimozione dei capi dal sistema DB, installatori e formatori (azienda SONYSZ Society)
 6. Altri - Negozi che ospiteranno i terminali
 ## Ambito del progetto
@@ -68,4 +68,19 @@ I vincoli che ci sono stati dati dall'azienda BBT SaS, dopo le varie riunioni so
 I rischi in cui possiamo incorrere durante lo sviluppo e la progettazione di questo progetto sono:
 - Imprevisti tecnici (errori, problemi o perdita di dati)
 - Si supera il budget previsto, anche quello per gli imprevisti
-- Superamento del tempo previsto,
+- Superamento del tempo previsto, o per causa di uno sbaglio dei lavoratori o per un indecisione o un cambio di progetto all'aultimo da parte del cliente
+- La qualità del risultato finale potrebbe non piacere al cliente
+- Compromossioni della sicurezza nei sistemi
+
+## Analisi Risorse Umane
+
+La nostra azienda ha solo due persone disponibili, le quali avranno per forza più ruoli da svolgere: 
+- Project Manager - Curuliuc Sebastian
+- Tech Manager - Curuliuc Sebastian
+- Lead Designer - Curuliuc Sebastian, Paolo Pedone
+- Documentation Developer - Curuliuc Seabstian, Paolo Pedone
+- Tester - Paolo Pedone
+- Back-end Developer - Paolo Pedone
+- Full-Stack Developer - Curuliuc Seabstian, Paolo Pedone
+
+Sarà commissionata la costruzione dei terminali a un'azienda esterna, esperta nel settore, in quanto la nostra azienda non ne è capace.
