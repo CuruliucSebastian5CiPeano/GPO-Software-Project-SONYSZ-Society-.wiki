@@ -45,7 +45,6 @@ Soltanto la creazione del database e delle tabelle saranno scritte a mano, per i
 ## Protocolli
 
 ### Protocollo di comunicazione
-Protocolli di comunicazione
 Il **TCP** è la soluzione affidabile necessaria a questa architettura. Dato che si possono aprire più socket contemporaneamente, ed essi identificano univocamente il client con cui si parla, il server può registrare gli IP da cui provengono i pacchetti, e garantire la segretezza dei pacchetti attraverso un algoritmo simmetrico.
 
 ### Protocollo di sicurezza
